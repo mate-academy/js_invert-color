@@ -1,3 +1,4 @@
+
 'use strict';
 
 const invertColor = require('./invertColor');
